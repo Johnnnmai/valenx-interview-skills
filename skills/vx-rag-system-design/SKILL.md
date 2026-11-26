@@ -1,6 +1,6 @@
 ---
 name: vx-rag-system-design
-description: Drill RAG, LLM and AI system design interview questions. Use when the user says /vx-rag-system-design, "practise RAG questions", "LLM system design interview", "design a chatbot over company docs" or wants to rehearse retrieval, chunking, evaluation, latency or cost tradeoffs. Two modes: rapid-fire concept checks from a 50-question bank, or a 30-minute whiteboard-style design round with a scored debrief.
+description: Drill RAG, LLM and AI system design interview questions. Use when the user says /vx-rag-system-design, "practise RAG questions", "LLM system design interview", "design a chatbot over company docs" or wants to rehearse retrieval, chunking, evaluation, latency or cost tradeoffs. Two modes, rapid-fire concept checks from a 50-question bank, or a 30-minute whiteboard-style design round with a scored debrief.
 ---
 
 # RAG and AI system design drill
