@@ -2,7 +2,7 @@
 
 Free, open-source **interview coach Skills** for AI agents. Turn Claude Code, Codex, Grok, Cursor or any agent that supports Skills into an interviewer that drills you for **AI engineer, ML/LLM engineer, PM and TPM** interviews.
 
-> 📥 **Get the free PDF checklists by email:** [PM + TPM Interview Checklists (2 one-page PDFs)](https://valenx.org/bonus?m=pm-tpm-checklists&utm_source=github&utm_medium=readme&utm_campaign=skillpack). One confirm email, unsubscribe anytime.
+> 🗂️ **Free ($0):** [PM Interview Framework Cards, 11 frameworks on quick-reference cards](https://sirjohnnymai.gumroad.com/l/pm-interview-framework-cards-free?utm_source=github&utm_medium=readme&utm_campaign=direct_1231&utm_content=valenx-interview-skills). Leave the price at $0 and enter your email; the cards open in your browser right away. You may get a few follow-up emails and can unsubscribe any time.
 
 ## The problem
 
@@ -77,13 +77,13 @@ valenx-interview-skills/
 
 ## More free resources
 
-- 60 AI engineer question deep dives: [aie.valenx.org](https://aie.valenx.org/?utm_source=github&utm_medium=readme&utm_campaign=skillpack)
-- 50 RAG and LLM questions with answers: [free page](https://aie.valenx.org/free/50-rag-llm-interview-questions/?utm_source=github&utm_medium=readme&utm_campaign=skillpack)
-- 📥 [Free PM + TPM interview checklists by email](https://valenx.org/bonus?m=pm-tpm-checklists&utm_source=github&utm_medium=readme&utm_campaign=skillpack)
+- 60 AI engineer question deep dives: [AI Engineer Interview Questions](https://johnnnmai.github.io/ai-engineer-interview-questions/?utm_source=github&utm_medium=readme&utm_campaign=skillpack)
+- 50 RAG and LLM questions with answers: [free page](https://johnnnmai.github.io/ai-engineer-interview-questions/free/50-rag-llm-interview-questions/?utm_source=github&utm_medium=readme&utm_campaign=skillpack)
+- 📥 [Free PM interview framework cards](https://sirjohnnymai.gumroad.com/l/pm-interview-framework-cards-free?utm_source=github&utm_medium=readme&utm_campaign=direct_1231&utm_content=valenx-interview-skills)
 
 ## 中文说明
 
-免费开源的 AI 面试教练 Skill 包，支持 Claude Code、Codex、Grok 等 Agent。一行安装：`npx -y skills add Johnnnmai/valenx-interview-skills -g --all`。包含模拟面试（1-5 分评分）、RAG/AI 系统设计、STAR 行为面试故事改写、面试前一晚清单四个 Skill。[免费领取 PM + TPM 面试清单 PDF（邮箱领取）](https://valenx.org/bonus?m=pm-tpm-checklists&utm_source=github&utm_medium=readme&utm_campaign=skillpack)
+免费开源的 AI 面试教练 Skill 包，支持 Claude Code、Codex、Grok 等 Agent。一行安装：`npx -y skills add Johnnnmai/valenx-interview-skills -g --all`。包含模拟面试（1-5 分评分）、RAG/AI 系统设计、STAR 行为面试故事改写、面试前一晚清单四个 Skill。[免费领取 PM 面试框架卡片](https://sirjohnnymai.gumroad.com/l/pm-interview-framework-cards-free?utm_source=github&utm_medium=readme&utm_campaign=direct_1231&utm_content=valenx-interview-skills)
 
 ## License
 
