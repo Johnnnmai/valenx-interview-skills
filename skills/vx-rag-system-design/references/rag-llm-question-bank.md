@@ -1,6 +1,6 @@
 # 50 RAG and LLM interview questions with model answers
 
-Source: Valenx free question set (https://aie.valenx.org/free/50-rag-llm-interview-questions/). Use as the drill bank; answer out loud first, then compare.
+Source: Valenx free question set (https://johnnnmai.github.io/ai-engineer-interview-questions/free/50-rag-llm-interview-questions/). Use as the drill bank; answer out loud first, then compare.
 
 ## RAG fundamentals (questions 1 to 10)
 
